@@ -117,8 +117,6 @@ Daemon threads for background tasks
 7. **Real-Time Monitoring**: Live metrics and performance tracking
 8. **Event-Driven Architecture**: Observer pattern with async notifications
 
-## Interview Talking Points
-
 ### When discussing this project, highlight:
 
 **Concurrency Knowledge**:
